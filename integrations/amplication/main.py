@@ -5,6 +5,8 @@ from amplication.client import AmplicationClient
 from enum import StrEnum
 
 
+import utils.transport
+import utils.session
 class ObjectKind(StrEnum):
     TEMPLATE = "amplication_template"
     RESOURCE = "amplication_resource"
